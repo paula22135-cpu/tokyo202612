@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>六本木美妝藥妝購物攻略</title>
+<style>
+:root{--ink:#252525;--muted:#707070;--paper:#faf8f5;--card:#fff;--line:#e9e3dc;--accent:#8d6b54;--soft:#f1eae3;--green:#39745b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC",sans-serif;line-height:1.6}
+header{padding:42px 20px 32px;background:linear-gradient(135deg,#eee4da,#faf8f5 70%);text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.2;margin:12px 0}
+header p{margin:10px auto 0;max-width:620px;color:#625b55}
+main{max-width:980px;margin:0 auto;padding:24px 18px 60px}
+section{margin:28px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}
+h2{font-size:22px;margin:0}.hint{font-size:12px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 4px 18px #392b1c08}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.product{display:flex;gap:14px;align-items:flex-start}.num{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-weight:800}
+.product h3,.store h3{font-size:16px;margin:1px 0 4px}.product p,.store p{font-size:13px;color:var(--muted);margin:0}
+.tag{display:inline-block;margin-top:8px;padding:3px 9px;border-radius:20px;background:#f4eee8;color:#755a45;font-size:11px}
+.store{display:flex;flex-direction:column;gap:8px}.store-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.hours{font-size:11px;color:var(--green);font-weight:700;white-space:nowrap}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.btn,button.btn{border:0;border-radius:999px;padding:9px 13px;background:var(--ink);color:white;text-decoration:none;font-size:12px;cursor:pointer;display:inline-block}
+a.btn.secondary,button.btn.secondary{background:var(--soft);color:#5d4939}
+.route{border-left:3px solid #c7ad98;padding:4px 0 4px 17px;margin:16px 0 0 7px}
+.step{position:relative;margin:0 0 18px}.step:before{content:"";position:absolute;left:-24px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--accent);border:3px solid #f3eae2}
+.time{font-size:12px;color:var(--accent);font-weight:800}.step strong{display:block;margin:2px 0}.step p{font-size:13px;color:var(--muted);margin:0}
+.checklist{display:grid;gap:10px}.check{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.check{align-items:center}.check input{margin:0 2px 0 0;accent-color:var(--green);width:17px;height:17px;flex:0 0 17px}.check label{flex:1}.check small{display:block;color:var(--muted);font-size:12px}.product-photo{width:104px;height:112px;flex:0 0 104px;object-fit:contain;border-radius:10px;background:#fff;padding:5px}.check label strong{display:block;margin-bottom:3px}
+.progress{height:7px;background:#eee8e2;border-radius:99px;overflow:hidden;margin:10px 0 4px}.bar{height:100%;width:0;background:var(--green);transition:width .2s}
+.mapbox{background:#f1ece6;border-radius:16px;padding:18px;text-align:center}.mapbox p{font-size:13px;color:var(--muted);max-width:600px;margin:5px auto 14px}
+.maplinks{display:flex;justify-content:center;flex-wrap:wrap;gap:9px}
+.note{font-size:12px;color:var(--muted);background:#f5f1ec;border-radius:12px;padding:13px 15px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:10px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}header{padding-top:34px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">TOKYO · ROPPONGI SHOPPING GUIDE</div>
+  <h1>六本木美妝藥妝購物攻略</h1>
+  <p>Day 4 晚上購物懶人包｜先逛 Don Quijote，缺貨再到松本清，不必把時間花在來回找店。</p>
+</header>
+<main>
+<section>
+  <div class="section-head"><h2>🛍️ 購買清單</h2><span class="hint">找到商品後勾選，追蹤購物進度</span></div>
+  <div class="card">
+    <div class="checklist" id="checklist">
+      <div class="check"><input type="checkbox" id="c1"><img class="product-photo" src="https://img.ananweb.jp/2024/02/17202518/2386-cosme5-6.jpg" alt="TOKIO INKARAMI PREMIUM 洗髮乳與護髮乳瓶身"><label for="c1"><strong>TOKIO IE 京喚羽洗護</strong><small>洗髮乳 Shampoo ＋ 護髮乳 Treatment｜圖片示意為 PREMIUM 系列；請依原本使用系列確認瓶身。</small></label></div>
+      <div class="check"><input type="checkbox" id="c2"><img class="product-photo" src="https://www.japanplaza.uk/cdn/shop/files/LululunPureBlueMoisturizingHydratingFaceMask7pcs01_1445x.jpg?v=1686601619" alt="LuLuLun Pure 藍色保濕面膜包裝"><label for="c2"><strong>LuLuLun 面膜</strong><small>圖片示意為 LuLuLun Pure 藍色保濕款；實際系列、包裝與片數可能不同。</small></label></div>
+      <div class="check"><input type="checkbox" id="c3"><img class="product-photo" src="https://media.myaster.com/images/products/1064642/tirtir-mask-fit-aura-silver-cushion-foundation-21n-ivory-18g/1064642_1.jpg?fit=bounds&width=840" alt="TIRTIR 銀色氣墊粉餅 21N"><label for="c3"><strong>TIRTIR 銀色粉餅／氣墊｜21N</strong><small>圖片為銀色外殼 21N 示意款；購買時請核對系列名稱、外殼顏色與色號。</small></label></div>
+      <div class="check"><input type="checkbox" id="c4"><img class="product-photo" src="https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3Ae905d98c-d293-4ece-ad04-e431c74e6d37/as/47vzrvk5p6sk37p7qpj3s82v__1832907-847__1.avif?fit=contain&height=1024&width=1024" alt="d'Alba White Truffle First Spray Serum 噴霧瓶"><label for="c4"><strong>d'Alba 空姐噴霧化妝水</strong><small>White Truffle First Spray Serum｜圖片為白松露初霧精華噴霧，請確認容量。</small></label></div>
+    </div>
+    <div class="progress"><div class="bar" id="bar"></div></div>
+    <div class="hint" id="count">已完成 0 / 4 項</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><h2>📍 六本木附近購物地點</h2><span class="hint">點選按鈕開啟 Google Maps</span></div>
+  <div class="grid">
+    <article class="card store">
+      <div class="store-top"><h3>1. Don Quijote 六本木店</h3><span class="hours">24 小時</span></div>
+      <p>東京都港區六本木 3-14-10</p>
+      <p><strong>建議先找：</strong>LuLuLun、TIRTIR、d'Alba，以及其他日韓美妝與藥妝。</p>
+      <p><strong>TOKIO IE：</strong>未確認有售，直接詢問店員。</p>
+      <div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Don+Quijote+Roppongi">Google Maps 導航</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Don+Quijote+Roppongi+Tokyo">查看店家</a></div>
+    </article>
+    <article class="card store">
+      <div class="store-top"><h3>2. 松本清 六本木店</h3><span class="hours">資料列示 09:00–23:00</span></div>
+      <p>東京都港區六本木 6-1-26</p>
+      <p><strong>建議找：</strong>LuLuLun 面膜、一般開架保養與彩妝。</p>
+      <p>四樣商品的分店即時庫存均未確認。</p>
+      <div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Matsumoto+Kiyoshi+Roppongi+6-1-26">Google Maps 導航</a></div>
+    </article>
+    <article class="card store">
+      <div class="store-top"><h3>3. Sugi 藥局 六本木店</h3><span class="hours">資料列示 24 小時</span></div>
+      <p>東京都港區六本木 7-14-10</p>
+      <p>作為 Donki、松本清缺貨時的備案；目前未確認四樣商品的分店庫存。</p>
+      <div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sugi+Drug+Roppongi+7-14-10">Google Maps 導航</a></div>
+    </article>
+    <article class="card store">
+      <div class="store-top"><h3>4. Tomod's 六本木 Hills 店</h3><span class="hours">平日 08:30–22:00</span></div>
+      <p>六本木 Hills West Walk 1F</p>
+      <p>可作為補充選項；週末營業時間可能不同，出發前請再確認。</p>
+      <div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tomod%27s+Roppongi+Hills">Google Maps 導航</a></div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><h2>🕠 Day 4 實際購物安排</h2><span class="hint">建議版｜依團體實際回飯店時間調整</span></div>
+  <div class="card">
+    <div class="route">
+      <div class="step"><span class="time">17:30 左右</span><strong>回到六本木飯店、稍作整理</strong><p>先放下行李、確認錢包與購物清單。若飯店實際位於赤坂／Ark Hills 一帶，出發前請以飯店地址重新導航。</p></div>
+      <div class="step"><span class="time">第一站</span><strong>Don Quijote 六本木店</strong><p>先集中找四樣商品。TOKIO IE 不一定有一般藥妝通路，找不到就先不要花太多時間。</p></div>
+      <div class="step"><span class="time">第二站（缺貨再去）</span><strong>松本清 六本木店</strong><p>優先補找 LuLuLun、TIRTIR、d'Alba；結帳前再次核對 TIRTIR 21N。</p></div>
+      <div class="step"><span class="time">還有時間再選</span><strong>Sugi 藥局／Tomod's</strong><p>作為第三備案，不建議為了不確定有貨的商品，把晚上時間都耗在逐間巡店。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><h2>🗺️ 地圖與路線</h2><span class="hint">即時路線請以 Google Maps 為準</span></div>
+  <div class="mapbox">
+    <div style="font-size:34px">📍 → 🛒 → 💄</div>
+    <strong>飯店 → Donki 六本木 → 松本清六本木</strong>
+    <p>開啟 Google Maps 查看目前交通、步行時間與店家最新營業資訊。由於飯店精確地址尚未確認，先提供店家位置搜尋與購物順序。</p>
+    <div class="maplinks">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Don+Quijote+Roppongi&waypoints=Matsumoto+Kiyoshi+Roppongi">查看店家路線</a>
+      <a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=drugstore+near+Roppongi+Station">搜尋附近藥妝店</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><h2>🗣️ 給店員看的日文</h2><span class="hint">點一下即可複製</span></div>
+  <div class="grid">
+    <div class="card"><strong>TOKIO IE 洗護</strong><p>TOKIO IEのシャンプーとトリートメントはありますか？</p><button class="btn secondary" onclick="copyText('TOKIO IEのシャンプーとトリートメントはありますか？',this)">複製日文</button></div>
+    <div class="card"><strong>LuLuLun 面膜</strong><p>ルルルンのフェイスマスクはありますか？</p><button class="btn secondary" onclick="copyText('ルルルンのフェイスマスクはありますか？',this)">複製日文</button></div>
+    <div class="card"><strong>TIRTIR 銀色 21N</strong><p>TIRTIRのシルバーのクッションファンデーション、21Nはありますか？</p><button class="btn secondary" onclick="copyText('TIRTIRのシルバーのクッションファンデーション、21Nはありますか？',this)">複製日文</button></div>
+    <div class="card"><strong>d'Alba 噴霧</strong><p>ダルバのホワイトトリュフファーストスプレーセラムはありますか？</p><button class="btn secondary" onclick="copyText('ダルバのホワイトトリュフファーストスプレーセラムはありますか？',this)">複製日文</button></div>
+  </div>
+</section>
+
+<div class="note">購物提醒：以上是購物規劃與店家搜尋入口，不代表分店即時庫存保證。TOKIO IE 尤其可能需要專業沙龍通路；四項商品出發前可先向店家確認。營業時間也可能因日期調整。</div>
+</main>
+<footer>Roppongi Shopping Plan · Personal trip checklist</footer>
+<script>
+const checks=[...document.querySelectorAll('#checklist input')];
+function update(){const n=checks.filter(x=>x.checked).length;document.getElementById('bar').style.width=(n/4*100)+'%';document.getElementById('count').textContent=`已完成 ${n} / 4 項`;}
+checks.forEach(x=>x.addEventListener('change',update));
+function copyText(t,b){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>{const old=b.textContent;b.textContent='已複製！';setTimeout(()=>b.textContent=old,1300);});}else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();b.textContent='已複製！';}}
+</script>
+</body>
+</html>
